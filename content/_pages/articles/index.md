@@ -40,6 +40,54 @@ permalink: /articles/
 
 <section class="section section-articles">
   <div class="section-header">
+    <h2 class="section-title">Platform Product Craft · 2026</h2>
+    <p class="section-subtitle">General lessons from platform product work — written from first principles and public sources, not about any employer's internal systems.</p>
+  </div>
+  <div class="article-grid">
+    <a class="article-card" href="{{ '/articles/2026-designing-platforms-for-coding-agents/' | relative_url }}">
+      <span class="article-card__tag"><i class="fas fa-robot"></i> Agent-Native Platforms</span>
+      <h3 class="article-card__title">When the Platform's Next User Is an Agent</h3>
+      <p class="article-card__lede">Seven design principles for internal platforms that coding agents can use safely: every capability through every door, plan before apply, bounded autonomy, agents as delegated identities, errors written for a reader with no context, metering by default, and governed defaults over review boards.</p>
+      <span class="article-card__read">Read article <i class="fas fa-arrow-right"></i></span>
+    </a>
+    <a class="article-card" href="{{ '/articles/2026-capacity-forecast-headroom-runway/' | relative_url }}">
+      <span class="article-card__tag"><i class="fas fa-chart-line"></i> Capacity Planning</span>
+      <h3 class="article-card__title">Forecast, Headroom, Runway — Capacity Planning for Platform Services</h3>
+      <p class="article-card__lede">Three numbers that make capacity conversations honest — a driver-based forecast, headroom that counts failure, and runway turned into an action date — plus the calibration loop that keeps them believable.</p>
+      <span class="article-card__read">Read article <i class="fas fa-arrow-right"></i></span>
+    </a>
+  </div>
+</section>
+
+<section class="section section-articles">
+  <div class="section-header">
+    <h2 class="section-title">Curious Engineering · Explainers</h2>
+    <p class="section-subtitle">How everyday systems and the natural world actually work, with diagrams drawn for each piece.</p>
+  </div>
+  <div class="article-grid">
+    <a class="article-card" href="{{ '/articles/2026-how-a-traffic-signal-knows-youre-there/' | relative_url }}">
+      <span class="article-card__tag"><i class="fas fa-traffic-light"></i> Everyday Systems</span>
+      <h3 class="article-card__title">How a Traffic Signal Knows You're There</h3>
+      <p class="article-card__lede">A coil in the road, a 50 kHz oscillator whose pitch rises when your car's steel arrives, a detector that closes a contact, and a controller that waits for a safe gap before handing you the green, with a conflict monitor watching every step.</p>
+      <span class="article-card__read">Read article <i class="fas fa-arrow-right"></i></span>
+    </a>
+    <a class="article-card" href="{{ '/articles/2026-how-vaccines-teach-your-body-to-remember/' | relative_url }}">
+      <span class="article-card__tag"><i class="fas fa-syringe"></i> How the Body Works</span>
+      <h3 class="article-card__title">How Vaccines Teach Your Body to Remember</h3>
+      <p class="article-card__lede">A kid-friendly explainer: your body builds billions of random antibody shapes before meeting any germ, picks the ones that fit and keeps some for decades. Plus why measles immunity lasts a lifetime and why tuberculosis is so much harder.</p>
+      <span class="article-card__read">Read article <i class="fas fa-arrow-right"></i></span>
+    </a>
+    <a class="article-card" href="{{ '/articles/2026-yellowstone-the-first-national-park/' | relative_url }}">
+      <span class="article-card__tag"><i class="fas fa-mountain"></i> Nature &amp; Public Lands</span>
+      <h3 class="article-card__title">Yellowstone and the Idea of a National Park</h3>
+      <p class="article-card__lede">In 1872 the same Congress that invited prospectors onto public land set aside two million acres "for the benefit and enjoyment of the people." How the idea won, what it got wrong, how a geyser works, and the hot-spring microbe behind PCR, with my own photographs.</p>
+      <span class="article-card__read">Read article <i class="fas fa-arrow-right"></i></span>
+    </a>
+  </div>
+</section>
+
+<section class="section section-articles">
+  <div class="section-header">
     <h2 class="section-title">Personal Projects</h2>
     <p class="section-subtitle">Built and deployed outside of Visa, as learning vehicles and proof-of-concept platforms.</p>
   </div>

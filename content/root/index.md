@@ -125,7 +125,10 @@ title: Harish Raghavendra - Staff Product Manager, GitHub Platform
         <ul>
             <li>Leading Product Management of <strong>Data Services and the Data Platform at GitHub scale</strong> — bringing seven years of self-service, AI-native platform experience from Visa to developer tooling used by millions of builders.</li>
             <li><strong>What I'm bringing forward:</strong> self-service platform thinking (Parsec), scaling foundational infrastructure with trust and audit-readiness (Tusker), and recent, direct experience shipping an AI-native product with several dozen agents (ViDA.AI) — where automation and human judgment need to compose, not compete.</li>
-            <li><strong>Early focus areas:</strong> getting deep on GitHub's platform surface area, understanding a builder community at a scale no internal enterprise platform ever exposed me to, and bringing a governance-and-trust lens to data platform decisions without slowing builders down.</li>
+            <li><strong>Agent-native internal platform:</strong> leading product definition and hands-on prototyping of a self-service platform where service teams, and the coding agents working for them, go from a repository to a running service with data services and governed defaults built in.</li>
+            <li><strong>Capacity planning:</strong> building a capacity planning and growth-forecasting tool for platform services (demand forecasts, headroom and runway, sizing and cost models), so service owners, finance and leadership share one view of capacity risk.</li>
+            <li><strong>Agent-first developer platform prototype:</strong> explored a design in which every service exposes both an API and an MCP endpoint, and agents work inside human-set guardrails, fully metered and audited.</li>
+            <li>Building these hands-on with AI coding agents, alongside product strategy and stakeholder alignment. Related writing: <a href="/articles/2026-designing-platforms-for-coding-agents/">designing platforms for coding agents</a> and <a href="/articles/2026-capacity-forecast-headroom-runway/">capacity planning</a>.</li>
         </ul>
     </div>
 

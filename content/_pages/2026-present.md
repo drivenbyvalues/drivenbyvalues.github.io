@@ -28,14 +28,14 @@ After seven years building data, AI, and governance platforms at Visa, I started
 </div>
 
 <div class="highlight-box">
-    <h3>Focus Areas — Product Management, Data Services &amp; Data Platform</h3>
-    <p>Leading Product Management for Data Services and the Data Platform at GitHub scale:</p>
+    <h3>What I'm Working On</h3>
+    <p>Leading Product Management for Data Services and the Data Platform. Since joining, the work has taken shape around three threads, which I'm building hands-on with AI coding agents alongside the product strategy:</p>
     <ul>
-        <li>Getting deep on GitHub's data platform surface area and where product, platform, and AI-native developer experience intersect.</li>
-        <li>Understanding the builder community GitHub serves at a scale no internal enterprise platform ever exposed me to — millions of developers rather than thousands of internal engineers.</li>
-        <li>Bringing a governance-and-trust lens to data platform decisions without slowing builders down — the same balance ViDA.AI was built around, applied to a very different surface.</li>
-        <li>Learning first, shipping second — the usual discipline for the first quarter in any new platform org.</li>
+        <li><strong>An agent-native internal platform:</strong> a self-service platform where service teams, and the coding agents working for them, go from a repository to a running service with data services and governed defaults built in. The same capabilities are available to people and to agents.</li>
+        <li><strong>Capacity planning and growth forecasting:</strong> a tool that gives platform services demand forecasts, headroom and runway, and sizing and cost models, so service owners, finance and leadership share one view of capacity risk and know when to act.</li>
+        <li><strong>An agent-first developer platform prototype:</strong> an exploration of what developer tooling looks like when agents do most of the work: every service exposes both an API and an MCP endpoint, and agents operate inside guardrails humans set, fully metered and audited.</li>
     </ul>
+    <p>These are internal projects, so I keep the specifics off this site. The general lessons are in two articles: <a href="/articles/2026-designing-platforms-for-coding-agents/">When the Platform's Next User Is an Agent</a> and <a href="/articles/2026-capacity-forecast-headroom-runway/">Forecast, Headroom, Runway</a>.</p>
 </div>
 
 <p>One last personal note: in my farewell email to Visa colleagues, I named this next chapter <em>Project Gratitude</em> — because after seven years of incredible people and partnerships, that's exactly what I'm feeling heading into this one.</p>
