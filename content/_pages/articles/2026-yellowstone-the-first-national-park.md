@@ -15,7 +15,7 @@ In the 1860s and 1870s, the American West was being taken apart for its value. G
 
 Then, on **March 1, 1872**, President Ulysses S. Grant signed a short law that did something no country had done before. It took more than two million acres of land in the Wyoming and Montana territories and set it aside, in the law's own words, *"as a public park or pleasuring-ground for the benefit and enjoyment of the people."*
 
-That law created **Yellowstone, the world's first national park**. Visiting it, standing at the rim of a canyon or watching a geyser go off on schedule, you understand why people fought to keep it.
+That law created **Yellowstone, the world's first national park**. We visited in the summer of 2026, driving in through the West Entrance along the Madison River. Standing at the rim of a canyon or watching a geyser go off on schedule, you understand why people fought to keep it.
 
 <figure class="article-photo">
 <img src="{{ '/assets/images/interests/photography/yellowstone-grand-prismatic.jpg' | relative_url }}" alt="Grand Prismatic Spring, Yellowstone, with bands of orange and teal around a deep blue centre" loading="lazy">
@@ -33,6 +33,11 @@ Why did Congress make an exception here?
 <figure class="diagram">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Timeline of Yellowstone from 1807 to the 1995 wolf reintroduction" font-family="system-ui,-apple-system,'Segoe UI',sans-serif"><title>Timeline of Yellowstone from 1807 to the 1995 wolf reintroduction</title><defs></defs><line x1="50" y1="150" x2="850" y2="150" stroke="#334155" stroke-width="3" stroke-linecap="round"/><text x="50" y="172" text-anchor="middle" font-size="11" fill="#64748b">1800</text><text x="250" y="172" text-anchor="middle" font-size="11" fill="#64748b">1850</text><text x="450" y="172" text-anchor="middle" font-size="11" fill="#64748b">1900</text><text x="650" y="172" text-anchor="middle" font-size="11" fill="#64748b">1950</text><text x="850" y="172" text-anchor="middle" font-size="11" fill="#64748b">2000</text><circle cx="78" cy="150" r="6" fill="#0f766e" stroke="#fff" stroke-width="2"/><polyline points="78,142 70,110" fill="none" stroke="#94a3b8"/><text x="70" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1807</text><text x="70" y="66" text-anchor="middle" font-size="11.5" fill="#334155">John Colter passes</text><text x="70" y="81" text-anchor="middle" font-size="11.5" fill="#334155">through the region</text><circle cx="306" cy="150" r="6" fill="#0f766e" stroke="#fff" stroke-width="2"/><polyline points="306,158 175,190" fill="none" stroke="#94a3b8"/><text x="175" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1864</text><text x="175" y="220" text-anchor="middle" font-size="11.5" fill="#334155">Yosemite Grant: land</text><text x="175" y="235" text-anchor="middle" font-size="11.5" fill="#334155">given to California</text><circle cx="334" cy="150" r="6" fill="#0f766e" stroke="#fff" stroke-width="2"/><polyline points="334,142 280,110" fill="none" stroke="#94a3b8"/><text x="280" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1870–71</text><text x="280" y="66" text-anchor="middle" font-size="11.5" fill="#334155">Washburn &amp; Hayden</text><text x="280" y="81" text-anchor="middle" font-size="11.5" fill="#334155">expeditions; Jackson</text><text x="280" y="96" text-anchor="middle" font-size="11.5" fill="#334155">photos, Moran paintings</text><circle cx="338" cy="150" r="9" fill="#b45309" stroke="#fff" stroke-width="2"/><polyline points="338,158 390,190" fill="none" stroke="#94a3b8"/><text x="390" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Mar 1, 1872</text><text x="390" y="220" text-anchor="middle" font-size="11.5" fill="#334155">Grant signs the Act:</text><text x="390" y="235" text-anchor="middle" font-size="11.5" fill="#334155">first national park</text><circle cx="394" cy="150" r="6" fill="#0f766e" stroke="#fff" stroke-width="2"/><polyline points="394,142 500,110" fill="none" stroke="#94a3b8"/><text x="500" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1886</text><text x="500" y="66" text-anchor="middle" font-size="11.5" fill="#334155">U.S. Army takes over</text><text x="500" y="81" text-anchor="middle" font-size="11.5" fill="#334155">protection (to 1918)</text><circle cx="426" cy="150" r="6" fill="#0f766e" stroke="#fff" stroke-width="2"/><polyline points="426,158 600,190" fill="none" stroke="#94a3b8"/><text x="600" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1894</text><text x="600" y="220" text-anchor="middle" font-size="11.5" fill="#334155">Lacey Act: poaching</text><text x="600" y="235" text-anchor="middle" font-size="11.5" fill="#334155">in the park punishable</text><circle cx="514" cy="150" r="6" fill="#0f766e" stroke="#fff" stroke-width="2"/><polyline points="514,142 700,110" fill="none" stroke="#94a3b8"/><text x="700" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1916</text><text x="700" y="66" text-anchor="middle" font-size="11.5" fill="#334155">National Park Service</text><text x="700" y="81" text-anchor="middle" font-size="11.5" fill="#334155">created</text><circle cx="830" cy="150" r="6" fill="#0f766e" stroke="#fff" stroke-width="2"/><polyline points="830,158 810,190" fill="none" stroke="#94a3b8"/><text x="810" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1995–96</text><text x="810" y="220" text-anchor="middle" font-size="11.5" fill="#334155">Gray wolves</text><text x="810" y="235" text-anchor="middle" font-size="11.5" fill="#334155">reintroduced</text></svg>
 <figcaption>From fur-trapper rumour to the National Park Service: the key moments in Yellowstone's first 125 years.</figcaption>
+</figure>
+
+<figure class="article-photo">
+<img src="{{ '/assets/images/interests/photography/yellowstone-madison-river-bend.jpg' | relative_url }}" alt="A bend in the Madison River beside the West Entrance Road, under a cloudy sky" loading="lazy">
+<figcaption>The Madison River beside the West Entrance Road, the first stretch of the park we saw. Photo: my own.</figcaption>
 </figure>
 
 ## How the Idea Won
@@ -68,6 +73,11 @@ The 1872 act didn't mention them, and over the following decades Native people w
 
 Yellowstone has more than **10,000 hydrothermal features** and roughly **500 geysers**, about half of all the geysers on Earth. They exist because the park sits on top of one of the world's largest volcanic systems. The **Yellowstone Caldera** formed during giant eruptions, the most recent about 631,000 years ago, and hot rock still lies a few miles below the surface.
 
+<figure class="article-photo">
+<img src="{{ '/assets/images/interests/photography/yellowstone-gibbon-falls.jpg' | relative_url }}" alt="Gibbon Falls cascading down a rock face in a forested canyon" loading="lazy">
+<figcaption>Gibbon Falls, where the Gibbon River tumbles about 84 feet down the edge of the Yellowstone Caldera. Photo: my own.</figcaption>
+</figure>
+
 A geyser needs four ingredients: **water, heat, a plumbing system with a constriction, and rock strong enough to hold pressure.**
 
 <figure class="diagram">
@@ -79,6 +89,11 @@ A geyser needs four ingredients: **water, heat, a plumbing system with a constri
 2. Deep down, the water is heated far past 100 °C. It **doesn't boil**, because the weight of water above raises the boiling point, just like a pressure cooker.
 3. A **narrow neck** in the plumbing traps steam bubbles and stops the water from circulating and cooling.
 4. Eventually a little water near the top boils or spills out. That **lowers the pressure** on the superheated water below, which instantly flashes to steam, expanding hundreds of times in volume and blasting the column out of the vent. Then the tube slowly refills and the cycle starts again.
+
+<figure class="article-photo">
+<img src="{{ '/assets/images/interests/photography/norris-geyser-basin-flats.jpg' | relative_url }}" alt="Steaming, mineral-crusted flats of Norris Geyser Basin" loading="lazy">
+<figcaption>Norris Geyser Basin, the hottest and most changeable thermal area in the park. Photo: my own.</figcaption>
+</figure>
 
 **Old Faithful** is famous because its plumbing is unusually stable. It erupts about every 60 to 110 minutes, and park rangers predict the next eruption from the duration of the last one: a long eruption empties more of the tube, so the next wait is longer. It's a natural system you can forecast with a simple model, and that is a nice lesson in itself.
 
@@ -101,6 +116,11 @@ Protection also gave nature room to recover, sometimes with help:
 
 - **Bison.** By 1902 only about two dozen wild bison survived in the park. Careful protection and breeding brought them back. Yellowstone is the only place in the United States where bison have lived continuously since prehistoric times, and today the herd numbers in the thousands.
 - **Wolves.** Wolves were deliberately wiped out of the park by the 1920s. In **1995–96**, gray wolves from Canada were reintroduced. Elk began behaving differently, and researchers still debate how far the effects rippled through willows, beavers and streams. That ongoing argument is itself a sign of a living ecosystem being studied rather than consumed.
+
+<figure class="article-photo">
+<img src="{{ '/assets/images/interests/photography/hayden-valley-bison-herd.jpg' | relative_url }}" alt="A bison herd grazing in Hayden Valley" loading="lazy">
+<figcaption>A bison herd in Hayden Valley. The park’s herd was rebuilt from about two dozen wild survivors in 1902, plus animals brought in from ranch herds. Photo: my own.</figcaption>
+</figure>
 
 <figure class="article-photo">
 <img src="{{ '/assets/images/interests/photography/yellowstone-elk-herd.jpg' | relative_url }}" alt="A herd of elk grazing in a Yellowstone meadow" loading="lazy">

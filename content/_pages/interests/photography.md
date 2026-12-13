@@ -196,6 +196,9 @@ Marble, symmetry, and reflection at the Taj Mahal.
   <figure><button type="button" class="photo-trigger" data-src="{{ '/assets/images/interests/photography/grand-teton-river.jpg' | relative_url }}" data-alt="A mountain river, Grand Teton"><img src="{{ '/assets/images/interests/photography/grand-teton-river.jpg' | relative_url }}" alt="A mountain river, Grand Teton" loading="lazy"></button><figcaption>Mountain River, Grand Teton</figcaption></figure>
   <figure><button type="button" class="photo-trigger" data-src="{{ '/assets/images/interests/photography/yellowstone-grand-prismatic.jpg' | relative_url }}" data-alt="Grand Prismatic Spring, Yellowstone"><img src="{{ '/assets/images/interests/photography/yellowstone-grand-prismatic.jpg' | relative_url }}" alt="Grand Prismatic Spring, Yellowstone" loading="lazy"></button><figcaption>Grand Prismatic Spring, Yellowstone</figcaption></figure>
   <figure><button type="button" class="photo-trigger" data-src="{{ '/assets/images/interests/photography/yellowstone-old-faithful.jpg' | relative_url }}" data-alt="Old Faithful Geyser, Yellowstone"><img src="{{ '/assets/images/interests/photography/yellowstone-old-faithful.jpg' | relative_url }}" alt="Old Faithful Geyser, Yellowstone" loading="lazy"></button><figcaption>Old Faithful Geyser, Yellowstone</figcaption></figure>
+  <figure><button type="button" class="photo-trigger" data-src="{{ '/assets/images/interests/photography/yellowstone-gibbon-falls.jpg' | relative_url }}" data-alt="Gibbon Falls, Yellowstone"><img src="{{ '/assets/images/interests/photography/yellowstone-gibbon-falls.jpg' | relative_url }}" alt="Gibbon Falls, Yellowstone" loading="lazy"></button><figcaption>Gibbon Falls, Yellowstone</figcaption></figure>
+  <figure><button type="button" class="photo-trigger" data-src="{{ '/assets/images/interests/photography/yellowstone-madison-river.jpg' | relative_url }}" data-alt="The Madison River near the West Entrance, Yellowstone"><img src="{{ '/assets/images/interests/photography/yellowstone-madison-river.jpg' | relative_url }}" alt="The Madison River near the West Entrance, Yellowstone" loading="lazy"></button><figcaption>Madison River, Yellowstone</figcaption></figure>
+  <figure><button type="button" class="photo-trigger" data-src="{{ '/assets/images/interests/photography/yellowstone-madison-river-bend.jpg' | relative_url }}" data-alt="A bend in the Madison River beside the West Entrance Road"><img src="{{ '/assets/images/interests/photography/yellowstone-madison-river-bend.jpg' | relative_url }}" alt="A bend in the Madison River beside the West Entrance Road" loading="lazy"></button><figcaption>Madison River Bend, Yellowstone</figcaption></figure>
 </div>
 
 ## Gallery — Sedona, AZ
@@ -324,6 +327,8 @@ document.addEventListener('DOMContentLoaded', function() {
     [44.525, -110.838, 'Grand Prismatic Spring, Yellowstone'],
     [44.460, -110.828, 'Old Faithful Geyser, Yellowstone'],
     [44.644, -110.441, 'Hayden Valley, Yellowstone'],
+    [44.653, -110.772, 'Gibbon Falls, Yellowstone'],
+    [44.656, -110.940, 'Madison River, Yellowstone'],
     [43.790, -110.682, 'Grand Teton National Park'],
     [43.865, -110.575, 'Grand Teton & Jackson Lake'],
     [36.112, -115.174, 'Las Vegas Strip, NV'],
