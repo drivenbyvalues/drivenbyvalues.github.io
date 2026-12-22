@@ -374,3 +374,16 @@ textarea:focus-visible {
   .react-lightbox__nav--prev { left: 0.4rem; }
   .react-lightbox__nav--next { right: 0.4rem; }
 }
+
+/* Early years page */
+.early-years .year-pillar-card h3 i { margin-right: 0.4rem; opacity: 0.8; }
+.early-timeline-wrap { overflow-x: auto; border-radius: 16px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+.early-timeline { width: 100%; border-collapse: collapse; font-size: 0.92rem; background: var(--surface, #fff); }
+.early-timeline th, .early-timeline td { padding: 0.6rem 0.8rem; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(127, 127, 127, 0.18); }
+.early-timeline th { font-weight: 600; background: rgba(127, 127, 127, 0.08); }
+.early-timeline td:first-child { white-space: nowrap; font-weight: 600; }
+.early-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.early-gallery figure { margin: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+.early-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: rgba(127, 127, 127, 0.08); border-radius: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
+.early-gallery figcaption { font-size: 0.85rem; color: var(--text-secondary, #6b7280); }
+.year-card--early .year-number { font-size: 1.25rem; }

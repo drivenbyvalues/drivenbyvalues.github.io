@@ -19,6 +19,10 @@ export function YearsIndex({ pages }: { pages: ContentPage[] }) {
             </a>
           )
         })}
+        <a href="/early-years/" className="year-card year-card--early">
+          <div className="year-number">1986–1998</div>
+          <div className="year-preview"><div className="year-subtitle">Early Years: school awards in sport, music and academics</div></div>
+        </a>
       </div>
     </div>
   )

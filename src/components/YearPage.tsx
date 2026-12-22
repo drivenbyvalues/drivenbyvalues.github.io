@@ -88,7 +88,7 @@ export function YearPage({ page }: { page: ContentPage }) {
 
         <nav className="year-navigation" aria-label="Year navigation">
           <ul>
-            <li>{year > 1998 && <a href={`/${year - 1}/`} className="year-nav-link"><i className="fas fa-chevron-left" aria-hidden="true" /><span>{year - 1}</span></a>}</li>
+            <li>{year > 1998 ? <a href={`/${year - 1}/`} className="year-nav-link"><i className="fas fa-chevron-left" aria-hidden="true" /><span>{year - 1}</span></a> : <a href="/early-years/" className="year-nav-link"><i className="fas fa-chevron-left" aria-hidden="true" /><span>Early Years</span></a>}</li>
             <li><a href="/years/" className="year-nav-link"><i className="fas fa-calendar-alt" aria-hidden="true" /><span>All Years</span></a></li>
             <li>{year < 2026 && <a href={`/${year + 1}/`} className="year-nav-link"><span>{year + 1}</span><i className="fas fa-chevron-right" aria-hidden="true" /></a>}</li>
           </ul>

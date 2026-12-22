@@ -26,6 +26,7 @@ title: Professional Timeline | Harish Raghavendra
         <li><a href="{{ '/2007-2009/index.html' | relative_url }}" class="nav-link" data-domains="fintech"><i class="fas fa-credit-card"></i><span>2007-2009</span><small>Technical Lead</small></a></li>
         <li><a href="{{ '/2005-2007/index.html' | relative_url }}" class="nav-link" data-domains="consulting,platform"><i class="fas fa-lightbulb"></i><span>2005-2007</span><small>Sr. Software Consultant</small></a></li>
         <li><a href="{{ '/2002-2005/index.html' | relative_url }}" class="nav-link" data-domains="research,ai"><i class="fas fa-flask"></i><span>2002-2005</span><small>Research Engineer</small></a></li>
+        <li><a href="{{ '/early-years/' | relative_url }}" class="nav-link" data-domains="research"><i class="fas fa-medal"></i><span>1986-1998</span><small>Early Years</small></a></li>
       </ul>
     </div>
     
