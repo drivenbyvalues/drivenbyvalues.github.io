@@ -2633,15 +2633,9 @@
         {
           "title": "Engineering Excellence",
           "items": [
-            {
-              "Code Coverage": "Achieved 87+% across APS stack, implemented Sonar for continuous monitoring."
-            },
-            {
-              "Performance": "Led initiative to optimize SLA for APS requests, improving performance by 200% to under 2 seconds per request."
-            },
-            {
-              "CI/CD": "Led continuous integration and continuous delivery improvements."
-            }
+            "Code Coverage: Achieved 87+% across APS stack, implemented Sonar for continuous monitoring.",
+            "Performance: Led initiative to optimize SLA for APS requests, improving performance by 200% to under 2 seconds per request.",
+            "CI/CD: Led continuous integration and continuous delivery improvements."
           ]
         },
         {
@@ -3134,9 +3128,7 @@
             "Published mini-press releases, blogs, and product announcements for Parsec/Tusker milestones.",
             "Drove cross-geo office hours (PA, BLR) and PaaS roadshows; instrumentation to measure usage, load times, and accessibility.",
             "Encouraged team to enroll in learning initiatives and volunteering; completed annual trainings before deadline.",
-            {
-              "Self-learning completed": "Executive writing workshop, Presentation skills, Tackling Inclusion, Self Advocacy from VisaU, ReactJS, Hadoop foundations in LinkedIn, People leadership, Virtual Leadership, BetterUp coaching for 4 months, Learning Festival on using Visa Big Data, The 5-Choices of Extraordinary Productivity."
-            }
+            "Self-learning completed: Executive writing workshop, Presentation skills, Tackling Inclusion, Self Advocacy from VisaU, ReactJS, Hadoop foundations in LinkedIn, People leadership, Virtual Leadership, BetterUp coaching for 4 months, Learning Festival on using Visa Big Data, The 5-Choices of Extraordinary Productivity."
           ]
         },
         {
@@ -3145,12 +3137,8 @@
             "Part of team hiring right talent.",
             "Weekly US TPM meeting, 1:1s with directs and stakeholders.",
             "Volunteered for Mentorship (2 mentees, 1 mentor) which lasted 6 months.",
-            {
-              "(Mentor) Delaine (TPgM) & Chris (analyst)": "setting goals, negotiation, and RACI decisions."
-            },
-            {
-              "(Mentee) Ramiro, Senior Director": "learned leadership challenges and strategic thinking."
-            },
+            "(Mentor) Delaine (TPgM) & Chris (analyst): setting goals, negotiation, and RACI decisions.",
+            "(Mentee) Ramiro, Senior Director: learned leadership challenges and strategic thinking.",
             "Weekly 1:1s with directs on career and growth opportunities.",
             "Stepped in for employee close to leaving Visa, listened deeply to needs and helped him stay."
           ]
