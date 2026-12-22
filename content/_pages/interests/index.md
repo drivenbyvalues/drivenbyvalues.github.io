@@ -49,6 +49,12 @@ permalink: /interests/
       <p class="article-card__lede">Grogu, the Razor Crest, an N-1 Starfighter, and a run of Marvel builds with my kids. Currently building a Bugatti.</p>
       <span class="article-card__read">Read more <i class="fas fa-arrow-right"></i></span>
     </a>
+    <a class="article-card" href="{{ '/interests/home-security/' | relative_url }}">
+      <span class="article-card__tag"><i class="fas fa-shield-alt"></i> Open-Source Home</span>
+      <h3 class="article-card__title">Subscription-Free Home Security</h3>
+      <p class="article-card__lede">An alarm, sensors, a smart lock, the garage, local cameras, phone alerts and remote access, built on Home Assistant and other open-source tools, with no monthly bills and no reliance on the cloud.</p>
+      <span class="article-card__read">Read more <i class="fas fa-arrow-right"></i></span>
+    </a>
     <a class="article-card" href="{{ '/earth/' | relative_url }}">
       <span class="article-card__tag"><i class="fas fa-globe-americas"></i> Interactive History</span>
       <h3 class="article-card__title">Earth, and everyone on it</h3>
