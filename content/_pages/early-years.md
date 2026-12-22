@@ -24,9 +24,9 @@ nav_order: 1
 <li>Recognised for high marks in the <strong>PUC (12th) examination, 1997–98</strong>, by the BHEL Brahmins' Welfare &amp; Cultural Association.</li>
 <li>83% in the ISKCON <strong>Sri Krishna Contest</strong> (8th standard, 1993) and a first class in a <strong>Sanskrit</strong> examination (1994).</li>
 </ul></article>
-<article class="year-pillar-card"><h3><i class="fas fa-drum" aria-hidden="true"></i> Music: Mridangam</h3><ul>
+<article class="year-pillar-card"><h3><i class="fas fa-drum" aria-hidden="true"></i> Music</h3><ul>
 <li><strong>3rd rank in Karnataka</strong> in the Karnatak Talavadya <strong>Senior Mridangam</strong> examination (Karnataka Secondary Education Examination Board, June 1995), with 72%.</li>
-<li><strong>2nd place</strong> at the <strong>Souharda Taranga</strong> inter-school music competition, Jayanagar (1988). The chief guest was the celebrated musician <strong>Mysore Ananthaswamy</strong>.</li>
+<li><strong>2nd place</strong> at the <strong>Souharda Taranga</strong> inter-school music competition, Jayanagar (1988), in the <strong>group singing</strong> (ವೃಂದಗಾನ) section. The chief guest was the celebrated musician <strong>Mysore Ananthaswamy</strong>.</li>
 <li><strong>2nd prize</strong> in mridangam at the Sri Pavanaja Sangeetha Kala Shala annual music competition.</li>
 <li><strong>3rd prize</strong> in percussion (instrumental) at Vijaya PU College's silver-jubilee year, 1996–97; 3rd in light music at the 1990–91 School Day.</li>
 </ul></article>
@@ -53,7 +53,7 @@ nav_order: 1
 <thead><tr><th>Year</th><th>Awarded by</th><th>Event</th><th>Result</th></tr></thead>
 <tbody>
 <tr><td>1986–87</td><td>Holy Mother School</td><td>Running race, potato race, musical chairs</td><td>1st in all three</td></tr>
-<tr><td>1988</td><td>Souharda Taranga, Jayanagar</td><td>Inter-school music competition (chief guest: Mysore Ananthaswamy)</td><td>2nd place</td></tr>
+<tr><td>1988</td><td>Souharda Taranga, Jayanagar</td><td>Inter-school music competition, group singing (chief guest: Mysore Ananthaswamy)</td><td>2nd place</td></tr>
 <tr><td>1990</td><td>Holy Mother School Day</td><td>Long jump, potato race</td><td>1st and 2nd</td></tr>
 <tr><td>1990</td><td>BHEL Brahmins' Welfare &amp; Cultural Association</td><td>Running race, 34th Karnataka Rajyotsava</td><td>3rd</td></tr>
 <tr><td>1990–91</td><td>Holy Mother School Day</td><td>Long jump; light music</td><td>3rd in each</td></tr>
@@ -82,7 +82,7 @@ nav_order: 1
 <div class="year-section__header"><h2>The certificates</h2><p>A selection from the folder. Names and family details are blurred.</p></div>
 <div class="early-gallery">
 <figure><a href="{{ '/assets/images/early-years/1987-holy-mother-merit.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/early-years/1987-holy-mother-merit.jpg' | relative_url }}" alt="Holy Mother School Certificate of Merit, 1986-87: first place in running race, potato race and musical chairs" loading="lazy"></a><figcaption>1986–87 · Three firsts in 1st standard</figcaption></figure>
-<figure><a href="{{ '/assets/images/early-years/1988-souharda-taranga-music.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/early-years/1988-souharda-taranga-music.jpg' | relative_url }}" alt="Souharda Taranga inter-school music competition certificate, 1988, second place, signed by chief guest Mysore Ananthaswamy" loading="lazy"></a><figcaption>1988 · Souharda Taranga music competition, 2nd place (chief guest Mysore Ananthaswamy)</figcaption></figure>
+<figure><a href="{{ '/assets/images/early-years/1988-souharda-taranga-music.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/early-years/1988-souharda-taranga-music.jpg' | relative_url }}" alt="Souharda Taranga inter-school music competition certificate, 1988, second place in group singing, signed by chief guest Mysore Ananthaswamy" loading="lazy"></a><figcaption>1988 · Souharda Taranga music competition, group singing, 2nd place (chief guest Mysore Ananthaswamy)</figcaption></figure>
 <figure><a href="{{ '/assets/images/early-years/1990-long-jump-potato-race.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/early-years/1990-long-jump-potato-race.jpg' | relative_url }}" alt="Holy Mother School certificate, 1990: first and second place in long jump and potato race" loading="lazy"></a><figcaption>1990 · Long jump and potato race</figcaption></figure>
 <figure><a href="{{ '/assets/images/early-years/1990-rajyotsava-running-race.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/early-years/1990-rajyotsava-running-race.jpg' | relative_url }}" alt="Certificate for third prize in running race at the 34th Karnataka Rajyotsava, November 1990" loading="lazy"></a><figcaption>1990 · Running race, 34th Karnataka Rajyotsava, 3rd</figcaption></figure>
 <figure><a href="{{ '/assets/images/early-years/1991-state-karate-championship.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/early-years/1991-state-karate-championship.jpg' | relative_url }}" alt="Karnataka Karate-Do Association certificate for the 13th Karnataka State Karate Championships, October 1991" loading="lazy"></a><figcaption>1991 · Karnataka State Karate Championships</figcaption></figure>
