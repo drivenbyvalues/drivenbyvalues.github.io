@@ -1,6 +1,9 @@
 ---
 layout: resume
 title: Certifications & Training
+summary: >-
+  Professional certifications, continuing training and conferences across
+  product strategy, generative AI, machine learning and cloud architecture.
 ---
 
 <div class="certifications-page">

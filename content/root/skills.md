@@ -1,6 +1,10 @@
 ---
 layout: resume
 title: Skills & Expertise
+summary: >-
+  Generative AI, agentic systems and machine learning, alongside the data
+  platform and infrastructure work underneath them — plus governance, risk
+  and compliance, and financial services domain depth.
 ---
 
 <div class="skills-page">

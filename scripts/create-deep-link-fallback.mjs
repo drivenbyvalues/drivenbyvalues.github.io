@@ -23,9 +23,27 @@ const shell = (await readFile(entrypoint, 'utf8')).replace(INJECTED, '')
 const pages = JSON.parse(
   await readFile(new URL('../src/generated/content.json', import.meta.url), 'utf8'),
 )
-// Routes rendered by React components rather than Markdown content. They have
-// no front matter, so they keep the site-wide card.
-const appRoutes = ['/earth/', '/glass/']
+// Routes rendered by React components rather than Markdown content. There is no
+// front matter to read them from, so their metadata is declared here - without
+// it they would advertise themselves with the site-wide card.
+const appRoutes = [
+  {
+    route: '/earth/',
+    metadata: {
+      title: 'Earth, and everyone on it',
+      summary: 'An interactive WebGL globe — the planet, and the people living on it.',
+    },
+  },
+  {
+    route: '/glass/',
+    metadata: {
+      title: 'Your name, in glass, crystal or diamond',
+      summary:
+        'A WebGL studio that renders your name in glass, crystal or diamond. Your photo ' +
+        'never leaves the device.',
+    },
+  },
+]
 
 const escapeAttribute = (value) =>
   String(value)
@@ -166,7 +184,7 @@ await writeFile(new URL('404.html', distUrl), notFound, 'utf8')
 await writeFile(entrypoint, buildDocument({ route: '/', metadata: {}, html: '' }), 'utf8')
 
 let written = 0
-for (const page of [...pages, ...appRoutes.map((route) => ({ route }))]) {
+for (const page of [...pages, ...appRoutes]) {
   const routePath = page.route.replace(/^\/+|\/+$/g, '')
   if (!routePath) continue
 
