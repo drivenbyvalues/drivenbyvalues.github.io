@@ -19,6 +19,12 @@ permalink: /interests/
 
 <section class="section section-articles">
   <div class="article-grid">
+    <a class="article-card" href="{{ '/interests/phenomatch/' | relative_url }}">
+      <span class="article-card__tag"><i class="fas fa-dna"></i> Drug Repurposing</span>
+      <h3 class="article-card__title">Phenomatch</h3>
+      <p class="article-card__lede">Matching already-approved drugs to the thousands of diseases with no approved therapy, by comparing symptoms rather than chemistry &mdash; with a traceable reason for every score. Open data, open licence, public API.</p>
+      <span class="article-card__read">Read more <i class="fas fa-arrow-right"></i></span>
+    </a>
     <a class="article-card" href="{{ '/interests/mridangam/' | relative_url }}">
       <span class="article-card__tag"><i class="fas fa-drum"></i> Carnatic Percussion</span>
       <h3 class="article-card__title">Mridangam</h3>
